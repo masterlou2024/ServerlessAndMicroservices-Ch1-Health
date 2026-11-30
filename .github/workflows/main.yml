@@ -7,7 +7,7 @@ on:
 
 env:
   AZURE_FUNCTIONAPP_NAME: Health                  # change this
-  PROJECT_PATH: './MyProjects'                    # folder containing the .csproj and host.json
+  PROJECT_PATH: '.'                               # folder containing the .csproj and host.json
   DOTNET_VERSION: '10.0.x'                        # match your project's TargetFramework
   OUTPUT_PATH: './output'
 
